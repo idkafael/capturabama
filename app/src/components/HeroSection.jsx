@@ -1,6 +1,5 @@
 import { AnimatedCard } from './AnimatedCard'
 import { AnimatedNumberBadge } from './AnimatedNumberBadge'
-import { LeadForm } from './LeadForm'
 
 export function HeroSection() {
   return (
@@ -15,7 +14,7 @@ export function HeroSection() {
           <div className="absolute inset-0 bg-gradient-to-r from-background/90 via-background/40 via-35% to-transparent" />
           <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent via-15% to-transparent" />
         </div>
-        <div className="relative z-10 w-full max-w-7xl mx-auto px-8 min-h-screen flex items-center">
+        <div className="relative z-20 w-full max-w-7xl mx-auto px-8 min-h-screen flex items-center">
           <div className="w-[55%] xl:w-[50%]">
             <div className="text-left">
               <div className="mb-6">
@@ -56,22 +55,21 @@ export function HeroSection() {
                   diferente.
                 </p>
               </div>
-              <div className="flex flex-col gap-4 items-start w-full max-w-md">
-                <div className="w-full">
-                  <LeadForm
-                    idPrefix="hero-desktop"
-                    onSubmit={(data) => console.log(data)}
-                    submitLabel="Participar gratuitamente"
-                  />
-                </div>
-                <p className="text-muted text-[11px] md:text-xs uppercase tracking-wider">
+              <div className="flex max-w-md w-full flex-col items-start gap-4">
+                <a
+                  href="#oferta"
+                  className="inline-flex w-full items-center justify-center rounded-full bg-gold px-8 py-3.5 text-sm font-bold uppercase tracking-wider text-white shadow-lg shadow-black/40 ring-2 ring-white/25 transition-all duration-200 hover:bg-gold-light hover:shadow-gold/50 hover:ring-white/40"
+                >
+                  Participar gratuitamente
+                </a>
+                <p className="text-muted text-[11px] uppercase tracking-wider md:text-xs">
                   Saia da Síndrome — Vagas limitadas
                 </p>
               </div>
             </div>
           </div>
         </div>
-        <div className="absolute bottom-0 left-0 right-0 h-40 bg-gradient-to-t from-background to-transparent z-10" />
+        <div className="pointer-events-none absolute bottom-0 left-0 right-0 z-[5] h-40 bg-gradient-to-t from-background to-transparent" />
       </div>
 
       <div className="lg:hidden relative w-full">
