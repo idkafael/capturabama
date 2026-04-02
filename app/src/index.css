@@ -1,28 +1,29 @@
 @import "tailwindcss";
 
 @theme {
-  --color-background: #0a0a0a;
-  --color-foreground: #fafafa;
-  --color-surface: #141414;
-  --color-surface-light: #1a1a1a;
-  --color-gold: #D4A520;
-  --color-gold-light: #F5D060;
-  --color-mustard: #EAA800;
-  --color-muted: #e0e0e0;
+  /* Paleta Bama Academy - vermelho vivo mas mais contido */
+  --color-background: #191717;
+  --color-foreground: #FCFCFB;
+  --color-surface: #5E2823;
+  --color-surface-light: #881913;
+  --color-gold: #C41E3A;
+  --color-gold-light: #E63946;
+  --color-mustard: #A40F08;
+  --color-muted: rgba(252, 252, 251, 0.75);
 }
 
 @layer utilities {
   .gradient-text-gold {
-    background: linear-gradient(135deg, #D4A520 0%, #F5D060 50%, #EAA800 100%);
+    background: linear-gradient(135deg, #E63946 0%, #C41E3A 50%, #A40F08 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
   }
   .glow-gold {
-    box-shadow: 0 0 20px rgba(212, 165, 32, 0.3);
+    box-shadow: 0 0 20px rgba(196, 30, 58, 0.35);
   }
   .glow-gold-sm {
-    box-shadow: 0 0 10px rgba(212, 165, 32, 0.2);
+    box-shadow: 0 0 10px rgba(196, 30, 58, 0.25);
   }
   .animate-border-spin {
     animation: border-spin 4s linear infinite;
@@ -30,7 +31,7 @@
   .underline-gold {
     display: inline-block;
     padding-bottom: 4px;
-    border-bottom: 2px solid #D4A520;
+    border-bottom: 2px solid #C41E3A;
   }
 }
 
@@ -42,12 +43,12 @@
 body {
   margin: 0;
   min-height: 100vh;
-  background-color: #0a0a0a;
-  color: #fafafa;
+  background-color: #191717;
+  color: #FCFCFB;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
 main {
-  color: #fafafa;
+  color: #FCFCFB;
 }

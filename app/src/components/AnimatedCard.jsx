@@ -7,7 +7,7 @@ export function AnimatedCard({ children, className = '', innerBg = 'bg-backgroun
           <div
             className="absolute inset-[-150%] animate-border-spin"
             style={{
-              background: 'conic-gradient(from 0deg, transparent 0%, transparent 70%, #D4A520 78%, #F5D060 82%, #D4A520 86%, transparent 94%, transparent 100%)',
+              background: 'conic-gradient(from 0deg, transparent 0%, transparent 70%, #C41E3A 78%, #E63946 82%, #C41E3A 86%, transparent 94%, transparent 100%)',
             }}
           />
         </div>

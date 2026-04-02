@@ -46,7 +46,7 @@ export function ModalColeta({ isOpen, onClose, onSubmit }) {
           <LeadForm
             idPrefix="modal"
             onSubmit={handleSubmit}
-            submitLabel="Quero participar gratuitamente"
+            submitLabel="Participar gratuitamente"
           />
         </AnimatedCard>
       </div>

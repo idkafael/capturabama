@@ -15,21 +15,17 @@ export function SergioLimaSection() {
               <div className="absolute -inset-3 rounded-full border border-gold/30" />
               <div className="absolute -inset-4 rounded-full border border-gold/10" />
               <div className="relative w-[240px] h-[240px] md:w-[320px] md:h-[320px] rounded-full overflow-hidden border-2 border-gold/40">
-                <div className="w-full h-full bg-gradient-to-br from-surface-light via-surface to-surface-light flex items-center justify-center">
-                  <svg
-                    className="w-20 h-20 md:w-28 md:h-28 text-gold/30"
-                    fill="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" />
-                  </svg>
-                </div>
+                <img
+                  src="https://imgur.com/fzGDvS3.png"
+                  alt="Diego José"
+                  className="w-full h-full object-cover"
+                />
               </div>
             </div>
           </div>
           <div className="flex-1 text-center md:text-left">
             <h2 className="text-3xl md:text-5xl font-extrabold mb-6">
-              Sérgio <span className="gradient-text-gold">Lima</span>
+              Diego <span className="gradient-text-gold">José</span>
             </h2>
             <div className="space-y-4 text-muted text-sm md:text-base leading-relaxed">
               <p>
@@ -45,7 +41,7 @@ export function SergioLimaSection() {
               </p>
               <p>
                 Hoje, através da mentoria{' '}
-                <span className="text-gold-light font-semibold">Esquadria Milionária</span>, Sérgio
+                <span className="text-gold-light font-semibold">Esquadria Milionária</span>, Diego
                 compartilha todo o conhecimento acumulado em anos de prática, entregando um passo a
                 passo claro para quem quer transformar sua esquadria em uma verdadeira máquina de
                 faturamento.

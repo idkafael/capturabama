@@ -23,17 +23,17 @@ export function HeroSection() {
                   <p className="text-gold text-[10px] md:text-xs tracking-[0.25em] uppercase mb-2">
                     EVENTO
                   </p>
-                  <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-wider">
-                    <span className="text-white">ESQUADRIA</span>{' '}
-                    <span className="underline-gold"><span className="gradient-text-gold">MILIONÁRIA</span></span>
+                  <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-wider">
+                    <span className="text-white">Bama</span>{' '}
+                    <span className="underline-gold"><span className="gradient-text-gold">Academy</span></span>
                   </h2>
                 </div>
               </div>
               <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-[3.2rem] leading-[1.15] mb-5">
-                Descubra o segredo que transformou uma{' '}
-                <span className="gradient-text-gold font-extrabold">vidraçaria de 40m²</span>{' '}
-                em uma estrutura de mais de{' '}
-                <span className="gradient-text-gold font-extrabold">1000m²</span>
+                <span className="gradient-text-gold font-extrabold">Saia da Sindrome</span> da{' '}
+                <span className="gradient-text-gold font-extrabold">Crise</span> e comece a{' '}
+                <span className="gradient-text-gold font-extrabold">Lucrar</span> de maneira Estratégica em{' '}
+                <span className="gradient-text-gold font-extrabold">2026</span>
               </h1>
               <div className="text-muted text-sm md:text-base mb-8 leading-relaxed max-w-lg space-y-4 font-medium">
                 <p>
@@ -77,9 +77,9 @@ export function HeroSection() {
       <div className="lg:hidden relative w-full">
         <div className="relative w-full aspect-[3/4] max-h-[55vh]">
           <img
-            alt="Sérgio Lima"
+            alt="Bama Academy"
             className="object-cover object-top w-full h-full"
-            src="https://sergiolima-lp.vercel.app/images/sergio-lima-hero-mobile.png"
+            src="https://imgur.com/OHb5JKO.png"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent via-20% to-transparent" />
         </div>
@@ -88,26 +88,27 @@ export function HeroSection() {
             <div className="text-center">
               <div className="mb-6">
                 <div className="inline-block">
-                  <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-wider">
-                    <span className="text-white">ESQUADRIA</span>{' '}
-                    <span className="underline-gold"><span className="gradient-text-gold">MILIONÁRIA</span></span>
+                  <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-wider">
+                    <span className="text-white">Bama</span>{' '}
+                    <span className="underline-gold"><span className="gradient-text-gold">Academy</span></span>
                   </h2>
                 </div>
               </div>
               <h1 className="text-2xl sm:text-3xl md:text-4xl leading-[1.15] mb-5">
-                Descubra o segredo que transformou uma{' '}
-                <span className="gradient-text-gold font-extrabold">vidraçaria de 40m²</span>{' '}
-                em uma estrutura de mais de{' '}
-                <span className="gradient-text-gold font-extrabold">1000m²</span>
+                <span className="gradient-text-gold font-extrabold">Saia da Sindrome</span> da{' '}
+                <span className="gradient-text-gold font-extrabold">Crise</span> e comece a{' '}
+                <span className="gradient-text-gold font-extrabold">Lucrar</span> de maneira Estratégica em{' '}
+                <span className="gradient-text-gold font-extrabold">2026</span>
               </h1>
               <div className="flex flex-col gap-4 items-center w-full">
-                <div className="w-full max-w-sm">
-                  <LeadForm
-                    idPrefix="hero-mobile"
-                    onSubmit={(data) => console.log(data)}
-                    submitLabel="Participar gratuitamente"
-                  />
-                </div>
+                <a
+                  href="https://chat.whatsapp.com/SEU_LINK_DO_GRUPO"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full max-w-sm inline-flex items-center justify-center px-6 py-4 rounded-lg font-semibold text-background bg-gold hover:opacity-90 transition-opacity"
+                >
+                  QUERO SER BAMA
+                </a>
               </div>
             </div>
           </AnimatedCard>
