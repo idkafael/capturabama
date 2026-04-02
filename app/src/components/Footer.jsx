@@ -5,11 +5,11 @@ export function Footer() {
         <div className="flex flex-col md:flex-row items-center justify-between gap-4">
           <div>
             <span className="text-sm font-bold tracking-wider">
-              <span className="text-white">ESQUADRIA</span>{' '}
-              <span className="gradient-text-gold">MILIONÁRIA</span>
+              <span className="text-white">BAMA</span>{' '}
+              <span className="gradient-text-gold">ACADEMY</span>
             </span>
           </div>
-          <p className="text-muted text-xs text-center">© 2026 Sérgio Lima. Todos os direitos reservados.</p>
+          <p className="text-muted text-xs text-center">© 2026 Diego José. Todos os direitos reservados.</p>
           <div className="flex items-center gap-4">
             <a href="#" className="text-muted text-xs hover:text-gold transition-colors">
               Termos de Uso

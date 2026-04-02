@@ -1,7 +1,7 @@
 const stats = [
-  { value: '15+', label: 'Anos de experiência' },
-  { value: '300+', label: 'Alunos mentorados' },
-  { value: '50M+', label: 'Faturamento gerado' },
+  { value: '15+', label: 'Anos no mercado digital' },
+  { value: 'R$ 100M+', label: 'Em faturamento estruturado' },
+  { value: '50+', label: 'Empresários mentorados' },
 ]
 
 export function SergioLimaSection() {
@@ -29,29 +29,28 @@ export function SergioLimaSection() {
             </h2>
             <div className="space-y-4 text-muted text-sm md:text-base leading-relaxed">
               <p>
-                Empresário, mentor e especialista no mercado de esquadrias com mais de 15 anos de
-                experiência no setor. Fundou e escalou sua própria empresa de esquadrias,
-                transformando um pequeno negócio local em uma referência regional.
+                Empresário, estrategista digital e especialista em tráfego pago e marketing com mais de{' '}
+                15 anos de experiência no mercado digital. Fundou e escalou projetos que já geraram mais de{' '}
+                <span className="text-gold font-semibold">R$ 100 milhões</span> em faturamento estruturado
+                para clientes e negócios.
               </p>
               <p>
-                Ao longo de sua trajetória, desenvolveu métodos exclusivos de gestão, vendas e
-                operação que já ajudaram{' '}
-                <span className="text-gold font-semibold">centenas de empresários</span> do ramo a
-                multiplicarem seus faturamentos e construírem negócios sólidos e lucrativos.
+                Ao longo da trajetória, desenvolveu métodos exclusivos de tráfego pago, vendas online e
+                uso de inteligência artificial que já ajudaram dezenas de empresários a escalarem suas
+                vendas de forma previsível e lucrativa.
               </p>
               <p>
-                Hoje, através da mentoria{' '}
-                <span className="text-gold-light font-semibold">Esquadria Milionária</span>, Diego
-                compartilha todo o conhecimento acumulado em anos de prática, entregando um passo a
-                passo claro para quem quer transformar sua esquadria em uma verdadeira máquina de
-                faturamento.
+                Hoje, através das suas mentorias, consultorias e conteúdos, Diego compartilha todo o
+                conhecimento prático acumulado, entregando um passo a passo claro para quem quer construir{' '}
+                <span className="text-gold font-semibold">funis de alta conversão</span> e transformar seu
+                negócio em uma verdadeira máquina de faturamento.
               </p>
             </div>
             <div className="flex flex-wrap justify-center md:justify-start gap-4 mt-8">
               {stats.map((stat) => (
                 <div
                   key={stat.label}
-                  className="text-center px-4 py-3 rounded-xl bg-surface border border-surface-light"
+                  className="text-center px-4 py-3 rounded-xl bg-black border border-white/10"
                 >
                   <p className="text-2xl md:text-3xl font-extrabold gradient-text-gold">
                     {stat.value}

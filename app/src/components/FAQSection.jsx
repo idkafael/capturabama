@@ -1,12 +1,18 @@
 import { useState } from 'react'
 
 const faqs = [
-  { q: 'O que é o Esquadria Milionária?', a: 'O Esquadria Milionária é uma mentoria completa para donos de esquadrias que desejam escalar seus negócios e multiplicar o faturamento.' },
-  { q: 'Para quem é essa mentoria?', a: 'Para donos de esquadrias que querem sair do operacional, empresários estagnados que precisam dar o próximo passo, e quem deseja multiplicar o faturamento.' },
-  { q: 'Quanto tempo dura o acesso?', a: 'O acesso à mentoria é completo e você pode assistir no seu ritmo. São 2 dias de imersão + todo o material de apoio.' },
+  {
+    q: 'O que é o evento Saia da Síndrome?',
+    a: 'É uma imersão com metodologia prática para empreendedores digitais que querem sair do ciclo de instabilidade, organizar tráfego, vendas e lucro de forma previsível.',
+  },
+  {
+    q: 'Para quem é essa mentoria?',
+    a: 'Para donos de agência, infoprodutores e negócios online que sentem que trabalham demais para pouco retorno, e para quem quer escalar com processo claro em tráfego pago e vendas.',
+  },
+  { q: 'Quanto tempo dura o acesso?', a: 'O acesso ao conteúdo é completo e você pode consumir no seu ritmo. São 2 dias de imersão ao vivo + material de apoio.' },
   {
     q: 'Eu já tenho uma empresa, mas estou estagnado. Essa mentoria serve para mim?',
-    a: 'Sim! A mentoria foi desenvolvida especialmente para ajudar empresários que estão estagnados a quebrar barreiras e dar o próximo passo no crescimento.',
+    a: 'Sim. O foco é quebrar estagnação com diagnóstico de oferta, funil e tráfego, para você retomar crescimento com métricas e execução objetiva.',
   },
   { q: 'Tem garantia?', a: 'Sim, oferecemos garantia de satisfação. Entre em contato para mais detalhes.' },
 ]
@@ -17,7 +23,7 @@ function FAQItem({ pergunta, resposta, isOpen, onClick }) {
       <button
         type="button"
         onClick={onClick}
-        className="w-full text-left p-5 md:p-6 rounded-xl bg-surface border border-surface-light hover:border-gold/30 transition-colors duration-300"
+        className="w-full text-left rounded-xl border border-white/10 bg-black p-5 transition-colors duration-300 hover:border-gold/40 md:p-6"
       >
         <div className="flex items-center justify-between gap-4">
           <span className="flex items-center gap-3">

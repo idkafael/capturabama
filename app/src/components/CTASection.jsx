@@ -8,17 +8,17 @@ export function CTASection() {
           Não deixe para depois
         </p>
         <h2 className="text-2xl md:text-4xl font-extrabold mb-6">
-          Comece agora a transformar <span className="gradient-text-gold">sua esquadria</span>
+          Comece agora a transformar <span className="gradient-text-gold">seu negócio digital</span>
         </h2>
         <p className="text-muted text-sm md:text-base mb-10 max-w-xl mx-auto leading-relaxed">
-          Junte-se a centenas de empresários que já estão faturando mais e construindo negócios sólidos
-          com o método Esquadria Milionária.
+          Junte-se a empresários que estão organizando tráfego, vendas e lucro com o evento Saia da
+          Síndrome.
         </p>
         <a
           href="#oferta"
           className="inline-flex items-center justify-center px-8 py-3.5 text-sm font-semibold text-background bg-gold hover:bg-gold-light transition-all duration-200 rounded-full shadow-lg shadow-black/20 hover:shadow-gold/30 uppercase tracking-wider"
         >
-          QUERO ENTRAR NO ESQUADRIA MILIONÁRIA
+          QUERO PARTICIPAR DO EVENTO SAIA DA SÍNDROME
         </a>
       </div>
     </section>

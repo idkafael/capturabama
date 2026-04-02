@@ -23,17 +23,6 @@ export function ParaQuemQuerSection() {
             </li>
           ))}
         </ul>
-        <div className="text-center space-y-4">
-          <p className="text-white text-base md:text-lg font-semibold">
-            E principalmente…
-          </p>
-          <p className="text-muted text-base md:text-lg leading-relaxed font-medium">
-            deixar de ser um vidraceiro travado
-            <br />
-            para se tornar um{' '}
-            <span className="gradient-text-gold font-bold">Vidraceiro High Ticket</span>.
-          </p>
-        </div>
       </div>
     </section>
   )

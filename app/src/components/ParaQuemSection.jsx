@@ -21,7 +21,6 @@ const pilares = [
     ),
     title: 'Lucro',
     desc: 'Precificação correta e controle financeiro.',
-    gradient: 'from-gold/20',
   },
   {
     icon: (
@@ -45,7 +44,6 @@ const pilares = [
     ),
     title: 'Produtividade',
     desc: 'Equipe alinhada e processos claros de execução.',
-    gradient: 'from-gold-light/20',
   },
   {
     icon: (
@@ -66,7 +64,6 @@ const pilares = [
     ),
     title: 'Encantamento',
     desc: 'Experiência de cliente que gera indicações e obras maiores.',
-    gradient: 'from-mustard/20',
   },
 ]
 
@@ -79,7 +76,7 @@ export function ParaQuemSection() {
           O que <span className="underline-gold"><span className="gradient-text-gold">mudou tudo</span></span>
         </h2>
         <p className="text-muted text-base md:text-lg text-center mb-12 font-medium max-w-2xl mx-auto">
-          Sérgio estruturou um método baseado em três pilares fundamentais:
+          Diego Bama estruturou um método baseado em três pilares fundamentais:
         </p>
         <div className="inline-block w-full mb-8">
           <p className="text-xl md:text-2xl font-bold text-center">
@@ -94,36 +91,22 @@ export function ParaQuemSection() {
             <div key={item.title} className="group relative">
               <div className="absolute -inset-[1px] rounded-2xl bg-gradient-to-b from-gold/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 blur-[1px]" />
               <AnimatedCard
-                className="h-full p-6 md:p-8 flex flex-col items-center text-center transition-all duration-500 group-hover:border-gold/30"
-                innerBg="bg-surface"
+                className="flex h-full min-h-[12rem] flex-col p-6 md:min-h-[14rem] md:p-8 transition-all duration-500 group-hover:border-gold/30"
+                innerBg="bg-black"
+                centerContent
               >
-                <div
-                  className={`w-full h-32 absolute top-0 left-0 right-0 rounded-t-2xl bg-gradient-to-b ${item.gradient} to-transparent opacity-50`}
-                />
-                <div className="relative z-10 w-16 h-16 rounded-full bg-gold/10 border border-gold/20 flex items-center justify-center mb-6 group-hover:bg-gold/20 transition-colors duration-300">
+                <div className="mb-6 flex h-16 w-16 flex-shrink-0 items-center justify-center rounded-full border border-gold/20 bg-gold/10 transition-colors duration-300 group-hover:bg-gold/20">
                   {item.icon}
                 </div>
-                <h3 className="relative z-10 text-xl md:text-2xl font-bold mb-4 text-white group-hover:text-gold transition-colors duration-300">
+                <h3 className="mb-4 text-xl font-bold text-white transition-colors duration-300 group-hover:text-gold md:text-2xl">
                   {item.title}
                 </h3>
-                <p className="relative z-10 text-muted text-sm md:text-base leading-relaxed font-medium">
+                <p className="max-w-sm text-sm font-medium leading-relaxed text-muted md:text-base">
                   {item.desc}
                 </p>
               </AnimatedCard>
             </div>
           ))}
-        </div>
-        <div className="text-muted text-base md:text-lg leading-relaxed space-y-4 max-w-3xl mx-auto font-medium text-center">
-          <p>
-            Quando esses três elementos funcionam juntos…
-          </p>
-          <p>
-            A vidraçaria deixa de ser apenas um lugar que executa obras…
-          </p>
-          <p>
-            e passa a se tornar uma{' '}
-            <span className="gradient-text-gold font-semibold">empresa estruturada</span>.
-          </p>
         </div>
       </div>
     </section>

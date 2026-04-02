@@ -1,10 +1,14 @@
 import { AnimatedCard } from './AnimatedCard'
 import { LeadForm } from './LeadForm'
+import { insertLead } from '../lib/leads'
 
 export function OfertaSection() {
-  function handleSubmit(data) {
-    // TODO: enviar para API ou integração
-    console.log(data)
+  async function handleSubmit(data) {
+    await insertLead(data, { source: 'oferta' })
+    const groupUrl = import.meta.env.VITE_WHATSAPP_GROUP_URL?.trim()
+    if (groupUrl) {
+      window.location.href = groupUrl
+    }
   }
 
   return (
@@ -14,7 +18,7 @@ export function OfertaSection() {
       <div className="relative z-10 max-w-xl mx-auto">
         <h2 className="text-2xl md:text-4xl font-bold mb-4 text-center">
           Garanta sua vaga no Evento{' '}
-          <span className="underline-gold"><span className="gradient-text-gold">Esquadria Milionária</span></span>
+          <span className="underline-gold"><span className="gradient-text-gold">Saia da Síndrome</span></span>
         </h2>
         <p className="text-muted text-base md:text-lg text-center mb-2 font-medium">
           Preencha seus dados abaixo e receba o acesso.
@@ -23,8 +27,11 @@ export function OfertaSection() {
           As vagas são limitadas.
         </p>
 
-        <AnimatedCard className="p-6 md:p-8" innerBg="bg-surface">
-          <LeadForm onSubmit={handleSubmit} />
+        <AnimatedCard className="p-6 md:p-8" innerBg="bg-black" prominentBorder>
+          <LeadForm
+            onSubmit={handleSubmit}
+            submitLabel="Quero participar do evento Saia da Síndrome"
+          />
         </AnimatedCard>
       </div>
     </section>

@@ -9,17 +9,29 @@ function formatTelefone(value) {
   return `(${digits.slice(0, 2)}) ${digits.slice(2, 7)}-${digits.slice(7)}`
 }
 
-export function LeadForm({ onSubmit, submitLabel = 'Quero participar do Evento Esquadria Milionária', idPrefix = '' }) {
+export function LeadForm({ onSubmit, submitLabel = 'Quero participar do evento Saia da Síndrome', idPrefix = '' }) {
   const [telefone, setTelefone] = useState('')
   const [email, setEmail] = useState('')
+  const [isSubmitting, setIsSubmitting] = useState(false)
+  const [submitError, setSubmitError] = useState(null)
 
   function handleTelefoneChange(e) {
     setTelefone(formatTelefone(e.target.value))
   }
 
-  function handleSubmit(e) {
+  async function handleSubmit(e) {
     e.preventDefault()
-    onSubmit?.({ email, telefone })
+    if (!onSubmit) return
+    setSubmitError(null)
+    setIsSubmitting(true)
+    try {
+      await Promise.resolve(onSubmit({ email, telefone }))
+    } catch (err) {
+      setSubmitError(err?.message ?? 'Não foi possível enviar. Tente novamente.')
+      setIsSubmitting(false)
+      return
+    }
+    setIsSubmitting(false)
   }
 
   const n = (id) => idPrefix ? `${idPrefix}-${id}` : id
@@ -61,10 +73,16 @@ export function LeadForm({ onSubmit, submitLabel = 'Quero participar do Evento E
       </div>
       <button
         type="submit"
-        className="w-full inline-flex items-center justify-center px-8 py-3.5 text-sm font-semibold text-background bg-gold hover:bg-gold-light transition-all duration-200 rounded-full shadow-lg shadow-black/20 hover:shadow-gold/30 uppercase tracking-wider"
+        disabled={isSubmitting}
+        className="w-full inline-flex items-center justify-center px-8 py-3.5 text-sm font-semibold text-background bg-gold hover:bg-gold-light transition-all duration-200 rounded-full shadow-lg shadow-black/20 hover:shadow-gold/30 uppercase tracking-wider disabled:pointer-events-none disabled:opacity-60"
       >
-        {submitLabel}
+        {isSubmitting ? 'Enviando…' : submitLabel}
       </button>
+      {submitError ? (
+        <p className="text-center text-sm font-medium text-gold" role="alert">
+          {submitError}
+        </p>
+      ) : null}
     </form>
   )
 }

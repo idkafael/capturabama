@@ -8,7 +8,7 @@ export function HeroSection() {
       <div className="hidden lg:block relative w-full min-h-screen">
         <div className="absolute inset-0 z-0">
           <img
-            alt="Sérgio Lima"
+            alt="Diego Bama"
             className="object-cover object-[65%_top] w-full h-full"
             src="https://sergiolima-lp.vercel.app/images/sergio-lima-hero.png"
           />
@@ -36,11 +36,15 @@ export function HeroSection() {
                 <span className="gradient-text-gold font-extrabold">2026</span>
               </h1>
               <div className="text-muted text-sm md:text-base mb-8 leading-relaxed max-w-lg space-y-4 font-medium">
-                <p>
-                  Existe um tipo de vidraceiro que vive preso em um ciclo:
-                </p>
+                <p>Existe um tipo de empreendedor digital que vive preso em um ciclo:</p>
                 <ul className="space-y-4 pl-0 list-none">
-                  {['Trabalha o dia inteiro na obra', 'Corre atrás de orçamento', 'Negocia preço com cliente', 'Resolve problema de equipe', 'E no final do mês… sobra pouco lucro.'].map((texto, index) => (
+                  {[
+                    'Trabalha o dia inteiro dentro do gerenciador de anúncios',
+                    'Corre atrás de cliente todo mês',
+                    'Precisa negociar preço constantemente.',
+                    'Vive resolvendo problema de campanha, lead ruim e equipe',
+                    'E no final do mês… o lucro continua baixo e imprevisível.',
+                  ].map((texto, index) => (
                     <li key={texto} className="flex gap-4 items-start">
                       <AnimatedNumberBadge number={index + 1} />
                       <span className="pt-1">{texto}</span>
@@ -48,12 +52,8 @@ export function HeroSection() {
                   ))}
                 </ul>
                 <p>
-                  Esse é o <span className="text-white font-semibold">vidraceiro travado</span>.
-                </p>
-                <p>
-                  Mas existe outro tipo de profissional no mercado.
-                  Um que construiu algo completamente diferente.
-                  Um <span className="gradient-text-gold font-semibold">vidraceiro High Ticket</span>.
+                  Mas existe outro tipo de profissional no mercado. Um que construiu algo completamente
+                  diferente.
                 </p>
               </div>
               <div className="flex flex-col gap-4 items-start w-full max-w-md">
@@ -65,7 +65,7 @@ export function HeroSection() {
                   />
                 </div>
                 <p className="text-muted text-[11px] md:text-xs uppercase tracking-wider">
-                  Esquadria Milionária — Vagas limitadas
+                  Saia da Síndrome — Vagas limitadas
                 </p>
               </div>
             </div>
@@ -102,9 +102,7 @@ export function HeroSection() {
               </h1>
               <div className="flex flex-col gap-4 items-center w-full">
                 <a
-                  href="https://chat.whatsapp.com/SEU_LINK_DO_GRUPO"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="#oferta"
                   className="w-full max-w-sm inline-flex items-center justify-center px-6 py-4 rounded-lg font-semibold text-background bg-gold hover:opacity-90 transition-opacity"
                 >
                   QUERO SER BAMA
@@ -112,20 +110,25 @@ export function HeroSection() {
               </div>
             </div>
           </AnimatedCard>
-          <div className="text-muted text-sm md:text-base mt-8 leading-relaxed max-w-md mx-auto space-y-4 font-medium">
-            <p>Existe um tipo de vidraceiro que vive preso em um ciclo:</p>
-            <ul className="space-y-4 pl-0 list-none">
-              {['Trabalha o dia inteiro na obra', 'Corre atrás de orçamento', 'Negocia preço com cliente', 'Resolve problema de equipe', 'E no final do mês… sobra pouco lucro.'].map((texto, index) => (
-                <li key={texto} className="flex gap-4 items-start">
+          <div className="text-muted mt-8 max-w-md space-y-4 text-sm font-medium leading-relaxed md:text-base mx-auto">
+            <p>Existe um tipo de empreendedor digital que vive preso em um ciclo:</p>
+            <ul className="list-none space-y-4 pl-0">
+              {[
+                'Trabalha o dia inteiro dentro do gerenciador de anúncios',
+                'Corre atrás de cliente todo mês',
+                'Precisa negociar preço constantemente.',
+                'Vive resolvendo problema de campanha, lead ruim e equipe',
+                'E no final do mês… o lucro continua baixo e imprevisível.',
+              ].map((texto, index) => (
+                <li key={texto} className="flex items-start gap-4">
                   <AnimatedNumberBadge number={index + 1} />
                   <span className="pt-1">{texto}</span>
                 </li>
               ))}
             </ul>
             <p>
-              Mas existe outro tipo de profissional no mercado.
-              Um que construiu algo completamente diferente.
-              Um <span className="gradient-text-gold font-semibold">vidraceiro High Ticket</span>.
+              Mas existe outro tipo de profissional no mercado. Um que construiu algo completamente
+              diferente.
             </p>
           </div>
         </div>

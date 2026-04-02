@@ -10,8 +10,8 @@ export function ModalColeta({ isOpen, onClose, onSubmit }) {
 
   if (!isOpen) return null
 
-  function handleSubmit(data) {
-    onSubmit?.(data)
+  async function handleSubmit(data) {
+    await onSubmit?.(data)
     onClose?.()
   }
 
