@@ -10,7 +10,7 @@ export function HeroSection() {
           <img
             alt="Diego Bama"
             className="object-cover object-[65%_top] w-full h-full"
-            src="https://sergiolima-lp.vercel.app/images/sergio-lima-hero.png"
+            src="/images/desktophero.png"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-background/90 via-background/40 via-35% to-transparent" />
           <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent via-15% to-transparent" />
